@@ -1,0 +1,669 @@
+<!doctype html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ד"ר בלה בן נפתלי — רפואה אסתטית באחוזת ברק</title>
+<meta name="description" content="רפואה אסתטית במראה טבעי באחוזת ברק: ביוסטימולטורים, בוטוקס, פיסול פנים ועיצוב שפתיים — בידי רופאה עם 12 שנות ניסיון. ייעוץ אישי ללא עלות.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Assistant:wght@300;400;600;700&family=Playpen+Sans+Hebrew:wght@400&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   ד"ר בלה בן נפתלי — רפואה אסתטית · אחוזת ברק
+   Design system: Minimal Luxury · ivory + champagne gold
+   ============================================================ */
+:root {
+  --bg: oklch(0.972 0.012 85);
+  --card: oklch(0.995 0.006 90);
+  --fg: oklch(0.235 0.028 55);
+  --fg-soft: oklch(0.33 0.03 55);
+  --muted: oklch(0.44 0.034 55);
+  --faint: oklch(0.52 0.028 55);
+  --primary: oklch(0.42 0.055 50);
+  --accent: oklch(0.68 0.105 82);
+  --accent-hover: oklch(0.62 0.11 80);
+  --accent-fg: oklch(0.2 0.03 55);
+  --accent-soft: oklch(0.68 0.105 82 / .14);
+  --accent-strong: oklch(0.68 0.105 82 / .38);
+  --band: oklch(0.941 0.019 80);
+  --band-deep: oklch(0.915 0.023 78);
+  --border: oklch(0.878 0.02 78);
+  --border-soft: oklch(0.878 0.02 78 / .6);
+  --gold-line: oklch(0.7 0.09 82 / .55);
+  --shadow-card: 0 22px 60px -22px oklch(0.32 0.045 55 / .22);
+  --shadow-soft: 0 6px 24px oklch(0.32 0.045 55 / .08);
+  --header-bg: oklch(0.972 0.012 85 / .84);
+  --wa: #25d366;
+  --r-s: 4px; --r-m: 10px; --r-l: 16px;
+  --tr: cubic-bezier(.2,.7,.2,1);
+  --font-display: 'Bellefair', 'Frank Ruhl Libre', serif;
+  --font-body: 'Assistant', -apple-system, sans-serif;
+  --font-voice: 'Playpen Sans Hebrew', cursive;
+  --gold: oklch(0.55 0.115 80);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: oklch(0.19 0.018 55); --card: oklch(0.233 0.02 55);
+    --fg: oklch(0.93 0.014 85); --fg-soft: oklch(0.86 0.015 85);
+    --muted: oklch(0.75 0.02 80); --faint: oklch(0.62 0.02 80);
+    --primary: oklch(0.78 0.06 82); --accent: oklch(0.76 0.115 84);
+    --accent-hover: oklch(0.81 0.115 84); --accent-fg: oklch(0.18 0.03 55);
+    --accent-soft: oklch(0.76 0.115 84 / .16); --accent-strong: oklch(0.76 0.115 84 / .4);
+    --band: oklch(0.222 0.02 55); --band-deep: oklch(0.245 0.021 55);
+    --border: oklch(0.33 0.02 60); --border-soft: oklch(0.33 0.02 60 / .6);
+    --gold-line: oklch(0.72 0.1 84 / .5); --header-bg: oklch(0.19 0.018 55 / .84);
+    --gold: var(--accent);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: oklch(0.19 0.018 55); --card: oklch(0.233 0.02 55);
+  --fg: oklch(0.93 0.014 85); --fg-soft: oklch(0.86 0.015 85);
+  --muted: oklch(0.75 0.02 80); --faint: oklch(0.62 0.02 80);
+  --primary: oklch(0.78 0.06 82); --accent: oklch(0.76 0.115 84);
+  --accent-hover: oklch(0.81 0.115 84); --accent-fg: oklch(0.18 0.03 55);
+  --accent-soft: oklch(0.76 0.115 84 / .16); --accent-strong: oklch(0.76 0.115 84 / .4);
+  --band: oklch(0.222 0.02 55); --band-deep: oklch(0.245 0.021 55);
+  --border: oklch(0.33 0.02 60); --border-soft: oklch(0.33 0.02 60 / .6);
+  --gold-line: oklch(0.72 0.1 84 / .5); --header-bg: oklch(0.19 0.018 55 / .84);
+  --gold: var(--accent);
+}
+:root[data-theme="light"] { --gold: oklch(0.55 0.115 80); }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  font-size: clamp(1.0625rem, 1.1vw, 1.1875rem);
+  line-height: 1.68; color: var(--fg-soft); background: var(--bg);
+  -webkit-font-smoothing: antialiased; overflow-x: clip;
+}
+body.pagefade { opacity: 0; }
+body.pagefade.pagein { opacity: 1; transition: opacity .45s var(--tr); }
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 400; color: var(--fg); line-height: 1.14; letter-spacing: .01em; }
+h1 { font-size: clamp(2.4rem, 6.5vw, 4.4rem); }
+h2 { font-size: clamp(1.75rem, 3.6vw, 2.6rem); line-height: 1.18; }
+h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); }
+p { max-width: 68ch; }
+a { color: inherit; text-decoration: none; }
+img, svg { max-width: 100%; display: block; }
+button { font: inherit; background: none; border: 0; cursor: pointer; color: inherit; }
+::selection { background: var(--accent-soft); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.container { max-width: 1160px; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 2.5rem); }
+section { padding-block: clamp(4rem, 9vw, 7.5rem); position: relative; }
+.band { background: var(--band); }
+.band-deep { background: var(--band-deep); }
+.eyebrow { display: inline-block; font-size: .86rem; font-weight: 600; letter-spacing: .34em; margin-inline-end: -.34em; color: var(--primary); margin-bottom: 1.1rem; }
+.sec-head { max-width: 720px; margin-bottom: clamp(2.2rem, 5vw, 3.6rem); }
+.sec-head p { margin-top: 1rem; color: var(--muted); }
+.center { text-align: center; }
+.center p, .center .voice { margin-inline: auto; }
+.hl { color: var(--gold); position: relative; white-space: nowrap; }
+.hl svg.hl-stroke { position: absolute; inset-inline: -2%; bottom: -.18em; width: 104%; height: .34em; }
+.hl svg.hl-stroke path { stroke: var(--accent); fill: none; stroke-width: 3.2; stroke-linecap: round; opacity: .85; }
+.voice { font-family: var(--font-voice); font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.65; color: var(--primary); max-width: 34ch; }
+.voice-sig { display: block; font-size: .82em; margin-top: .5rem; opacity: .78; }
+.gold-rule { width: 64px; height: 1px; background: var(--gold-line); border: 0; margin-block: 1.4rem; }
+.center .gold-rule { margin-inline: auto; }
+
+.btn {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
+  background: var(--accent); color: var(--accent-fg); font-weight: 700; font-size: 1.02rem; letter-spacing: .01em;
+  padding: .95rem 2rem; border-radius: var(--r-s); overflow: hidden; white-space: nowrap;
+  transition: transform .25s var(--tr), box-shadow .25s var(--tr), background .25s;
+}
+.btn:hover { background: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 14px 34px -12px var(--accent-strong); }
+.btn:active { transform: translateY(0); transition-duration: .08s; }
+.btn-sm { padding: .6rem 1.25rem; font-size: .92rem; }
+.btn-lg { padding: 1.1rem 2.6rem; font-size: 1.1rem; }
+.btn-ghost { background: transparent; color: var(--fg); border: 1px solid var(--border); font-weight: 600; }
+.btn-ghost:hover { background: var(--card); border-color: var(--accent); box-shadow: none; }
+.icon-btn {
+  display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 50%;
+  border: 1px solid var(--border); color: var(--primary); transition: border-color .25s, transform .25s var(--tr);
+}
+.icon-btn:hover { border-color: var(--accent); transform: translateY(-2px); }
+.icon-btn svg { width: 18px; height: 18px; }
+
+/* ---------- Header ---------- */
+.site-header { position: sticky; top: 0; z-index: 90; background: var(--header-bg); border-bottom: 1px solid transparent; transition: border-color .3s; }
+.site-header::before { content: ''; position: absolute; inset: 0; z-index: -1; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.site-header.scrolled { border-bottom-color: var(--border-soft); }
+.header-in { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 74px; }
+.brand { display: flex; align-items: center; gap: .7rem; min-width: 0; }
+.brand-mark { width: 44px; height: 44px; flex: 0 0 auto; }
+.brand-txt { line-height: 1.2; }
+.brand-txt strong { display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.22rem; color: var(--fg); letter-spacing: .02em; }
+.brand-txt small { display: block; font-size: .68rem; letter-spacing: .28em; margin-inline-end: -.28em; color: var(--faint); }
+.main-nav { display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2rem); }
+.main-nav a { position: relative; font-weight: 600; font-size: .98rem; color: var(--fg-soft); padding-block: .4rem; display: inline-flex; align-items: center; gap: .35rem; }
+.main-nav a::after { content: ''; position: absolute; inset-inline: 0; bottom: -2px; height: 2px; background: var(--accent); transform: scaleX(0); transition: transform .3s var(--tr); }
+.main-nav a:hover::after { transform: scaleX(1); }
+.header-cta { display: flex; align-items: center; gap: .7rem; }
+.burger { display: none; position: relative; width: 44px; height: 44px; z-index: 120; }
+.burger span, .burger span::before, .burger span::after {
+  content: ''; position: absolute; inset-inline-start: 10px; width: 24px; height: 2px;
+  background: var(--fg); border-radius: 2px; transition: transform .3s var(--tr), top .3s var(--tr), opacity .2s;
+}
+.burger span { top: 21px; }
+.burger span::before { inset-inline-start: 0; top: -7px; }
+.burger span::after { inset-inline-start: 0; top: 7px; }
+body.menu-open .burger span { background: transparent; }
+body.menu-open .burger span::before { top: 0; transform: rotate(45deg); }
+body.menu-open .burger span::after { top: 0; transform: rotate(-45deg); }
+.mobile-menu {
+  position: fixed; inset: 0; z-index: 110; background: var(--bg); display: flex; flex-direction: column;
+  padding: 96px 2rem 2.2rem; opacity: 0; visibility: hidden; transition: opacity .3s var(--tr), visibility .3s; overflow-y: auto;
+}
+body.menu-open .mobile-menu { opacity: 1; visibility: visible; }
+.mobile-menu a.mm-link { font-family: var(--font-display); font-size: 1.7rem; color: var(--fg); padding-block: .55rem; display: block; }
+.mobile-menu .mm-item { opacity: 0; transform: translateY(14px); transition: opacity .4s var(--tr), transform .4s var(--tr); }
+body.menu-open .mobile-menu .mm-item { opacity: 1; transform: none; }
+.mm-foot { margin-top: auto; padding-top: 1.6rem; display: grid; gap: .8rem; }
+body.menu-open { overflow: hidden; }
+@media (max-width: 960px) { .main-nav, .header-cta .btn, .header-cta .icon-btn { display: none; } .burger { display: block; } }
+
+/* ---------- Hero ---------- */
+.hero { position: relative; overflow: clip; display: flex; align-items: flex-end; min-height: 92svh; padding-block: 0 clamp(3rem, 7vh, 5rem); }
+.hero-fallback { position: absolute; inset: 0; overflow: hidden; z-index: 0; }
+.hero-fallback::before, .hero-fallback::after { content: ''; position: absolute; width: 65vmax; height: 65vmax; border-radius: 50%; filter: blur(90px); opacity: .5; }
+.hero-fallback::before { background: radial-gradient(circle, oklch(0.82 0.07 82 / .8), transparent 65%); top: -18%; inset-inline-start: -12%; animation: drift-a 26s ease-in-out infinite alternate; }
+.hero-fallback::after { background: radial-gradient(circle, oklch(0.7 0.06 45 / .65), transparent 65%); bottom: -22%; inset-inline-end: -14%; animation: drift-b 32s ease-in-out infinite alternate; }
+.hero-fallback .fb-mid { position: absolute; width: 48vmax; height: 48vmax; border-radius: 50%; background: radial-gradient(circle, oklch(0.9 0.04 90 / .55), transparent 60%); top: 22%; inset-inline-start: 30%; filter: blur(80px); opacity: .55; animation: drift-c 38s ease-in-out infinite alternate; }
+@keyframes drift-a { from { transform: translate(0,0) scale(1);} to { transform: translate(9vmax,7vmax) scale(1.12);} }
+@keyframes drift-b { from { transform: translate(0,0) scale(1.08);} to { transform: translate(-8vmax,-6vmax) scale(.95);} }
+@keyframes drift-c { from { transform: translate(0,0);} to { transform: translate(-10vmax,8vmax);} }
+.hero-overlay { position: absolute; inset: 0; z-index: 1; background: radial-gradient(120% 90% at 50% 20%, transparent 30%, oklch(0.2 0.03 55 / .2) 100%), linear-gradient(to top, oklch(0.2 0.03 55 / .5) 0%, oklch(0.2 0.03 55 / .18) 48%, transparent 78%); }
+.hero-content { position: relative; z-index: 2; width: 100%; }
+.hero-content .eyebrow { color: var(--primary); }
+.hero-sub { font-size: clamp(1.12rem, 1.6vw, 1.3rem); max-width: 56ch; margin-top: 1.3rem; color: var(--fg-soft); }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 2rem; align-items: center; }
+.trust-strip { display: flex; flex-wrap: wrap; gap: .6rem 1.8rem; margin-top: 2.4rem; padding-top: 1.4rem; border-top: 1px solid var(--border-soft); font-size: .98rem; }
+.trust-strip span { display: inline-flex; align-items: center; gap: .5rem; font-weight: 600; }
+.trust-strip svg { width: 15px; height: 15px; color: var(--accent); flex: 0 0 auto; }
+.scroll-cue { position: absolute; bottom: 1.1rem; inset-inline-start: 50%; transform: translateX(50%); z-index: 3; width: 26px; height: 42px; border: 1.5px solid var(--border); border-radius: 14px; display: flex; justify-content: center; padding-top: 8px; }
+.scroll-cue::before { content: ''; width: 3px; height: 8px; border-radius: 3px; background: var(--accent); animation: cue 1.8s ease-in-out infinite; }
+@keyframes cue { 0%,100% { transform: translateY(0); opacity: 1; } 60% { transform: translateY(12px); opacity: .2; } }
+.hero-chip { position: absolute; z-index: 2; inset-inline-end: clamp(1rem,7vw,7rem); top: 20%; background: var(--card); border: 1px solid var(--border-soft); border-radius: var(--r-m); padding: 1.1rem 1.4rem; box-shadow: var(--shadow-soft); color: var(--fg); display: flex; align-items: center; gap: .9rem; }
+.hero-chip svg { width: 44px; height: 44px; flex: 0 0 auto; }
+.hero-chip b { display: block; font-size: 1.05rem; font-weight: 700; }
+.hero-chip small { font-size: .8rem; opacity: .78; }
+@media (max-width: 720px) { .hero-chip { display: none; } }
+
+/* ---------- Cards & grids ---------- */
+.grid { display: grid; gap: clamp(1.1rem, 2.4vw, 1.8rem); }
+.g3 { grid-template-columns: repeat(3, 1fr); }
+.g4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1020px) { .g4 { grid-template-columns: repeat(2, 1fr); } .g3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .g3, .g4 { grid-template-columns: 1fr; } }
+.card { background: var(--card); border: 1px solid var(--border-soft); border-radius: var(--r-m); padding: clamp(1.4rem, 3vw, 2rem); transition: transform .3s var(--tr), box-shadow .3s var(--tr), border-color .3s; }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-card); border-color: var(--border); }
+.card h3 { margin-bottom: .55rem; }
+.card p { font-size: 1.02rem; color: var(--muted); }
+.card .ic { width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--gold-line); display: flex; align-items: center; justify-content: center; margin-bottom: 1.1rem; color: var(--gold); background: var(--accent-soft); }
+.card .ic svg { width: 21px; height: 21px; }
+.treat-ic { width: 46px; height: 46px; color: var(--gold); }
+a.tcard { display: flex; flex-direction: column; }
+a.tcard .tc-num { font-family: var(--font-display); font-size: 2.1rem; color: var(--gold-line); line-height: 1; margin-bottom: .9rem; }
+a.tcard .tc-more { margin-top: auto; padding-top: 1.1rem; font-weight: 700; font-size: .92rem; color: var(--gold); display: inline-flex; align-items: center; gap: .4rem; }
+a.tcard .tc-more svg { width: 15px; height: 15px; transition: transform .25s var(--tr); }
+a.tcard:hover .tc-more svg { transform: translateX(-4px); }
+.principle { border: 0; border-top: 1px solid var(--gold-line); border-radius: 0; background: transparent; padding: 1.6rem .2rem 0; }
+.principle:hover { transform: none; box-shadow: none; }
+
+/* ---------- Stats ---------- */
+.stats { text-align: center; }
+.stat b { font-family: var(--font-display); font-weight: 400; font-size: clamp(3rem, 5.5vw, 4.2rem); color: var(--fg); display: block; line-height: 1; min-height: 1.05em; }
+.stat b .unit { font-size: .6em; color: var(--gold); }
+.stat > span { display: block; margin-top: .6rem; font-size: 1.08rem; color: var(--fg-soft); font-weight: 600; line-height: 1.45; }
+
+/* ---------- Reveal ---------- */
+.rv { opacity: 0; transform: translateY(20px); transition: opacity .65s var(--tr), transform .65s var(--tr); }
+.rv.in { opacity: 1; transform: none; }
+.rv-d1 { transition-delay: .08s; } .rv-d2 { transition-delay: .16s; } .rv-d3 { transition-delay: .24s; }
+.rv-d4 { transition-delay: .32s; } .rv-d5 { transition-delay: .4s; }
+
+/* ---------- About ---------- */
+.two-col { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+@media (max-width: 860px) { .two-col { grid-template-columns: 1fr; } }
+.about-mark { position: relative; aspect-ratio: 1; max-width: 420px; margin-inline: auto; display: flex; align-items: center; justify-content: center; }
+.about-mark .ring { position: absolute; inset: 0; border: 1px solid var(--gold-line); border-radius: 50%; }
+.about-mark .ring2 { inset: 9%; opacity: .6; }
+.about-mark svg { width: 56%; }
+
+/* ---------- Articles ---------- */
+.art-card { display: flex; flex-direction: column; overflow: hidden; padding: 0; }
+.art-card .art-cover { height: 190px; position: relative; overflow: hidden; background: linear-gradient(135deg, var(--band), var(--band-deep)); }
+.art-card .art-cover svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.art-card .art-body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; flex: 1; }
+.chip { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .12em; padding: .28rem .8rem; border-radius: 100px; border: 1px solid var(--gold-line); color: var(--gold); background: var(--accent-soft); width: fit-content; }
+.art-card h3 { margin-top: .85rem; font-size: 1.3rem; }
+.art-card .meta { margin-top: .5rem; font-size: .88rem; color: var(--faint); }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--band-deep); border-top: 1px solid var(--border-soft); padding-top: clamp(3rem, 6vw, 4.5rem); font-size: .95rem; }
+.foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr; gap: clamp(1.6rem, 4vw, 3rem); padding-bottom: 2.6rem; }
+@media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .foot-grid { grid-template-columns: 1fr; } }
+.f-brand .brand-mark { width: 52px; height: 52px; margin-bottom: .9rem; }
+.f-brand strong { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; color: var(--fg); display: block; }
+.f-brand .tag { color: var(--muted); margin-top: .3rem; font-size: .92rem; }
+.f-brand .voice { font-size: 1.02rem; margin-top: 1.1rem; color: var(--primary); }
+.f-col h4 { font-size: .8rem; font-weight: 700; letter-spacing: .3em; color: var(--faint); margin-bottom: 1rem; }
+.f-col a { display: block; padding-block: .34rem; color: var(--fg-soft); font-weight: 600; transition: color .2s; }
+.f-col a:hover { color: var(--gold); }
+.f-contact p { color: var(--muted); margin-bottom: .5rem; font-size: .98rem; }
+.f-contact a { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; color: var(--fg); padding-block: .3rem; }
+.f-contact svg { width: 15px; height: 15px; color: var(--gold); }
+.legal-bar { border-top: 1px solid var(--border-soft); padding-block: 1.2rem; display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; align-items: center; font-size: .86rem; color: var(--faint); }
+
+/* ---------- Floating ---------- */
+.wa-float { position: fixed; bottom: 1.2rem; inset-inline-start: 1.2rem; z-index: 80; width: 56px; height: 56px; border-radius: 50%; background: var(--wa); display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 30px -8px rgb(37 211 102 / .55); transition: transform .25s var(--tr), bottom .25s var(--tr); }
+.wa-float:hover { transform: translateY(-3px) scale(1.04); }
+.wa-float svg { width: 28px; height: 28px; fill: #fff; }
+.sticky-cta { position: fixed; bottom: 0; inset-inline: 0; z-index: 85; display: none; gap: .6rem; padding: .7rem .9rem calc(.7rem + env(safe-area-inset-bottom)); background: var(--header-bg); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-top: 1px solid var(--border-soft); transform: translateY(110%); transition: transform .35s var(--tr); }
+.sticky-cta.on { transform: none; }
+.sticky-cta .btn { flex: 1; }
+.sticky-cta .icon-btn { width: 48px; height: 48px; flex: 0 0 auto; background: var(--card); }
+@media (max-width: 900px) { .sticky-cta { display: flex; } body.bar-on .wa-float { bottom: calc(4.9rem + env(safe-area-inset-bottom)); } }
+
+/* ---------- Utilities ---------- */
+.mt1 { margin-top: 1rem; } .mt2 { margin-top: 2rem; } .mt3 { margin-top: 3rem; }
+.tiny { font-size: .9rem; color: var(--faint); }
+.urgency { display: inline-flex; align-items: center; gap: .5rem; font-size: .98rem; font-weight: 600; color: var(--muted); }
+.urgency .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: pulse 2.2s ease-in-out infinite; flex: 0 0 auto; }
+@keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 var(--accent-strong); } 55% { box-shadow: 0 0 0 7px transparent; } }
+.skip-link { position: fixed; top: -60px; inset-inline-start: 1rem; z-index: 300; background: var(--fg); color: var(--bg); padding: .6rem 1.2rem; border-radius: var(--r-s); font-weight: 700; transition: top .2s; }
+.skip-link:focus { top: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .rv { opacity: 1 !important; transform: none !important; }
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body data-wa-text='היי, הגעתי מהאתר של ד&quot;ר בלה בן נפתלי ואשמח לתאם ייעוץ אישי'>
+<a class="skip-link" href="#main">דילוג לתוכן הראשי</a>
+
+<header class="site-header">
+  <div class="container header-in">
+    <a class="brand" href="#" aria-label="דר בלה בן נפתלי — רפואה אסתטית, לדף הבית">
+      <svg class="brand-mark" viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="103" fill="none" stroke="#C4A15E" stroke-width="1.6" opacity=".5"/><g fill="none" stroke="#C4A15E" stroke-linecap="round" stroke-linejoin="round"><path d="M110 152 C 91 129, 91 95, 110 62 C 129 95, 129 129, 110 152 Z" stroke-width="4.4"/><path d="M110 152 C 91 129, 91 95, 110 62 C 129 95, 129 129, 110 152 Z" stroke-width="3.6" opacity=".82" transform="translate(110 152) rotate(-33) scale(.82) translate(-110 -152)"/><path d="M110 152 C 91 129, 91 95, 110 62 C 129 95, 129 129, 110 152 Z" stroke-width="3.6" opacity=".82" transform="translate(110 152) rotate(33) scale(.82) translate(-110 -152)"/><path d="M62 161 Q 110 184 158 161" stroke-width="3.2" opacity=".9"/></g></svg>
+      <span class="brand-txt"><strong>ד"ר בלה בן נפתלי</strong><small>רפואה אסתטית · אחוזת ברק</small></span>
+    </a>
+    <nav class="main-nav" aria-label="ניווט ראשי">
+      <a href="#hero">ראשי</a>
+      <a href="#about">אודות</a>
+      <a href="#treatments">טיפולים</a>
+      <a href="#articles">מאמרים</a>
+      <a href="#contact">צור קשר</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-sm" href="#contact" data-cta="header">לתיאום ייעוץ אישי</a>
+      <a class="icon-btn" data-tel href="tel:+972546613751" aria-label="חיוג למרפאה"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l1.5 4.5L8 10a12 12 0 0 0 6 6l1.5-2.5L20 15v4a1.5 1.5 0 0 1-1.7 1.5A16.5 16.5 0 0 1 3.5 5.7 1.5 1.5 0 0 1 5 4Z"/></svg></a>
+      <button class="burger" aria-expanded="false" aria-label="פתיחת תפריט"><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a class="mm-link mm-item" href="#hero">ראשי</a>
+    <a class="mm-link mm-item" href="#about">אודות</a>
+    <a class="mm-link mm-item" href="#treatments">טיפולים</a>
+    <a class="mm-link mm-item" href="#articles">מאמרים</a>
+    <a class="mm-link mm-item" href="#contact">צור קשר</a>
+    <div class="mm-foot mm-item">
+      <a class="btn" href="#contact" data-cta="mobile-menu">לתיאום ייעוץ אישי ללא עלות</a>
+      <a class="btn btn-ghost" data-tel href="tel:+972546613751">חיוג למרפאה</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero" aria-label="פתיח">
+  <div class="hero-fallback" aria-hidden="true"><span class="fb-mid"></span></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="hero-chip" aria-hidden="true">
+    <svg viewBox="0 0 220 220"><circle cx="110" cy="110" r="103" fill="none" stroke="#C4A15E" stroke-width="2" opacity=".6"/><g fill="none" stroke="#C4A15E" stroke-linecap="round"><path d="M110 152 C 91 129, 91 95, 110 62 C 129 95, 129 129, 110 152 Z" stroke-width="5"/><path d="M62 161 Q 110 184 158 161" stroke-width="4" opacity=".9"/></g></svg>
+    <span><b>12 שנות רפואה</b><small>ברפואה אסתטית למראה טבעי</small></span>
+  </div>
+  <div class="container hero-content">
+    <div>
+      <span class="eyebrow">רפואה אסתטית למראה טבעי · אחוזת ברק</span>
+      <h1>להיראות כמו עצמך —<br>בגרסה הכי <span class="hl">רעננה<svg class="hl-stroke" viewBox="0 0 120 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 30 3, 90 3, 117 8"/></svg></span> שלך</h1>
+      <p class="hero-sub">הזרקות עדינות וביוסטימולטורים שמעוררים את העור לייצר קולגן בעצמו. ד"ר בלה בן נפתלי, רופאה עם 12 שנות ניסיון, מלווה אותך לתוצאה שנראית טבעית — בלי מראה "עשוי".</p>
+      <div class="hero-ctas">
+        <a class="btn btn-lg" href="#contact" data-cta="hero">לתיאום ייעוץ אישי ללא עלות</a>
+        <a class="btn btn-ghost" href="#treatments">להכיר את הטיפולים ←</a>
+      </div>
+      <div class="trust-strip">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>12 שנות רפואה</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>כל הזרקה — בידי הרופאה</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>ייעוץ ראשון ללא עלות</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>קבלה בתיאום מראש</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<!-- ============ טיפולים ============ -->
+<section id="treatments" aria-label="הטיפולים במרפאה">
+  <div class="container">
+    <div class="sec-head rv">
+      <span class="eyebrow">הטיפולים</span>
+      <h2>פחות "לעשות משהו בפנים".<br>יותר להחזיר את מה שכבר שם.</h2>
+      <p>כל טיפול מתחיל בשאלה מה נכון לך — ולפעמים התשובה היא בכלל טיפול אחר, קטן יותר. אלה חמשת התחומים שבהם ד"ר בן נפתלי מתמחה:</p>
+    </div>
+    <div class="grid g3">
+      <a class="card tcard rv" href="#contact">
+        <span class="tc-num">01</span>
+        <svg class="treat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M24 40C15 31 15 19 24 7c9 12 9 24 0 33Z"/><path d="M24 40V19M24 27c-2.5-2-4.5-2.5-7-2.5M24 23c2.5-2 4.5-2.5 7-2.5"/></svg>
+        <h3>ביוסטימולטורים וחידוש עור</h3>
+        <p>סקולפטרה, זרעי סלמון ומזותרפיה — טיפולים שמלמדים את העור לייצר קולגן מחדש.</p>
+        <span class="tc-more">לתיאום ייעוץ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5m6-6-6 6 6 6"/></svg></span>
+      </a>
+      <a class="card tcard rv rv-d1" href="#contact">
+        <span class="tc-num">02</span>
+        <svg class="treat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 14c4 14 10 21 14 24 4-3 10-10 14-24"/><path d="M14 10c3.5 2 6.8 3 10 3s6.5-1 10-3"/></svg>
+        <h3>פיסול פנים וקו לסת</h3>
+        <p>החזרת נפח שאבד, חידוד קו הלסת והצ'יקבונס בחומצה היאלורונית — במילימטרים, לא במיליליטרים.</p>
+        <span class="tc-more">לתיאום ייעוץ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5m6-6-6 6 6 6"/></svg></span>
+      </a>
+      <a class="card tcard rv rv-d2" href="#contact">
+        <span class="tc-num">03</span>
+        <svg class="treat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 30c6-4 10-10 12-18M40 30c-6-4-10-10-12-18M12 38h24M17 33.5 15 38m16-4.5L33 38"/></svg>
+        <h3>בוטוקס וקמטי הבעה</h3>
+        <p>החלקת קמטי מצח, בין הגבות וצידי העיניים — במינון שמשאיר לך את ההבעה, רק בלי הקמט.</p>
+        <span class="tc-more">לתיאום ייעוץ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5m6-6-6 6 6 6"/></svg></span>
+      </a>
+      <a class="card tcard rv rv-d3" href="#contact">
+        <span class="tc-num">04</span>
+        <svg class="treat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 24c5-7 10-9 13-6l3 3 3-3c3-3 8-1 13 6-6 8-12 12-16 12S14 32 8 24Z"/><path d="M18 24h12"/></svg>
+        <h3>עיצוב שפתיים</h3>
+        <p>הגדרה, איזון ולחות — שפתיים שנראות מלאות וטבעיות, לא "שפתיים של הזרקה".</p>
+        <span class="tc-more">לתיאום ייעוץ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5m6-6-6 6 6 6"/></svg></span>
+      </a>
+      <a class="card tcard rv rv-d4" href="#contact">
+        <span class="tc-num">05</span>
+        <svg class="treat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M26 8c0 10-6 14-6 20a6 6 0 0 0 11 3M22 34h6"/></svg>
+        <h3>פיסול אף ללא ניתוח</h3>
+        <p>איזון גבנון, הרמת קצה ויישור קו — בהזרקה מדויקת של דקות, בלי הרדמה מלאה ובלי החלמה.</p>
+        <span class="tc-more">לתיאום ייעוץ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5m6-6-6 6 6 6"/></svg></span>
+      </a>
+      <div class="card rv rv-d5" style="display:flex;flex-direction:column;justify-content:center;background:var(--band);border-style:dashed">
+        <h3 style="font-family:var(--font-body);font-weight:700;font-size:1.05rem">מתלבטת מה נכון לך?</h3>
+        <p>בדיוק בשביל זה יש ייעוץ. כמה דקות עם ד"ר בן נפתלי, בלי עלות ובלי מחויבות — יוצאים עם תשובה.</p>
+        <a class="btn btn-sm mt1" href="#contact" data-cta="treatments-grid" style="align-self:flex-start">לתיאום ייעוץ אישי</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ למה אצלנו ============ -->
+<section class="band" aria-label="למה לבחור במרפאה">
+  <div class="container">
+    <div class="sec-head rv">
+      <span class="eyebrow">למה דווקא כאן</span>
+      <h2>ההבדל הוא לא המזרק.<br>ההבדל הוא היד שמחזיקה אותו.</h2>
+    </div>
+    <div class="grid g4">
+      <div class="card rv">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7Z"/><path d="M9 12l2 2 4-4.5"/></svg></span>
+        <h3>רופאה. לא קוסמטיקאית.</h3>
+        <p>12 שנות רפואה לפני שנוגעים בפנים שלך. אנטומיה היא לא קורס סוף שבוע.</p>
+      </div>
+      <div class="card rv rv-d1">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21C7 16.5 4 13 4 9.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 8 3.5c0 3.5-3 7-8 11.5Z"/></svg></span>
+        <h3>גישה טבעית באמת</h3>
+        <p>ביוסטימולטורים שמעוררים את העור לייצר קולגן בעצמו — לא מילוי שמכסה, חידוש שעובד מבפנים.</p>
+      </div>
+      <div class="card rv rv-d2">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></svg></span>
+        <h3>הכל אצלה. באמת הכל.</h3>
+        <p>הייעוץ, ההזרקה, המעקב — ואפילו המענה לפניות. את מדברת עם הרופאה שלך.</p>
+      </div>
+      <div class="card rv rv-d3">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 12h8M12 3a9 9 0 1 0 9 9"/><path d="M21 5c-2.5 0-4 1.5-4 4"/></svg></span>
+        <h3>כנות לפני מזרק</h3>
+        <p>אם טיפול לא נכון לך — היא תגיד, גם כשזה אומר שלא יהיה טיפול.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ אודות ============ -->
+<section id="about" aria-label="על ד״ר בלה בן נפתלי">
+  <div class="container two-col">
+    <div class="rv">
+      <span class="eyebrow">מי מטפלת בך</span>
+      <h2>ד"ר בלה בן נפתלי</h2>
+      <hr class="gold-rule">
+      <p>רופאה בעלת 12 שנות ניסיון, המתמחה ברפואה אסתטית למראה טבעי. הטיפול במרפאה מתחיל תמיד בשיחה אישית — להבין מה חשוב לך, ורק אחר כך להחליט יחד מה נכון לעשות.</p>
+      <p class="mt1">הקבלה במרפאה, ברקפות 26 באחוזת ברק, היא בתיאום מראש בלבד.</p>
+      <p class="voice mt2">"לפני שנוגעים בפנים — מקשיבים לאדם.<span class="voice-sig">— ד"ר בלה בן נפתלי</span></p>
+    </div>
+    <div class="about-mark rv rv-d2" aria-hidden="true">
+      <span class="ring"></span><span class="ring ring2"></span>
+      <svg viewBox="0 0 220 220"><g fill="none" stroke="#C4A15E" stroke-linecap="round" stroke-linejoin="round"><path d="M110 152 C 91 129, 91 95, 110 62 C 129 95, 129 129, 110 152 Z" stroke-width="4.4"/><path d="M110 152 C 91 129, 91 95, 110 62 C 129 95, 129 129, 110 152 Z" stroke-width="3.6" opacity=".82" transform="translate(110 152) rotate(-33) scale(.82) translate(-110 -152)"/><path d="M110 152 C 91 129, 91 95, 110 62 C 129 95, 129 129, 110 152 Z" stroke-width="3.6" opacity=".82" transform="translate(110 152) rotate(33) scale(.82) translate(-110 -152)"/><path d="M62 161 Q 110 184 158 161" stroke-width="3.2" opacity=".9"/></g></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ מספרים ============ -->
+<section class="band-deep stats" aria-label="נתונים">
+  <div class="container grid g4">
+    <div class="stat rv"><b><span data-to="12">0</span></b><span>שנות רפואה</span></div>
+    <div class="stat rv rv-d1"><b><span data-to="5">0</span></b><span>תחומי טיפול עיקריים</span></div>
+    <div class="stat rv rv-d2"><b><span data-to="100">0</span><span class="unit">%</span></b><span>מההזרקות — בידי הרופאה עצמה</span></div>
+    <div class="stat rv rv-d3"><b><span data-to="20">0</span></b><span>דקות ייעוץ אישי ראשון</span></div>
+  </div>
+</section>
+
+<!-- ============ העקרונות ============ -->
+<section aria-label="הגישה הטיפולית">
+  <div class="container">
+    <div class="sec-head rv center" style="margin-inline:auto">
+      <span class="eyebrow">הגישה</span>
+      <h2>שלושה עקרונות שלא זזים</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card principle rv">
+        <p class="voice">"פחות זה יותר. תמיד אפשר להוסיף — אי אפשר להוריד."</p>
+        <p class="mt1">המינון נבנה בהדרגה, פגישה אחרי פגישה, כדי שהתוצאה תמיד תישאר בצד הטבעי של הקו.</p>
+      </div>
+      <div class="card principle rv rv-d1">
+        <p class="voice">"עובדים עם הגוף, לא נגדו."</p>
+        <p class="mt1">עדיפות לחומרים שמעוררים את מנגנוני ההתחדשות של העור עצמו — קולגן שלך, לא רק חומר מילוי.</p>
+      </div>
+      <div class="card principle rv rv-d2">
+        <p class="voice">"אף אחת לא יוצאת עם סימן שאלה."</p>
+        <p class="mt1">כל שאלה נענית לפני הטיפול — מחיר, כאב, זמן החלמה. ומספר הטלפון שעונה אחר כך הוא של הרופאה.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ מאמרים ============ -->
+<section class="band" id="articles" aria-label="מאמרים">
+  <div class="container">
+    <div class="sec-head rv">
+      <span class="eyebrow">כדאי לקרוא לפני שמגיעים</span>
+      <h2>מרכז הידע</h2>
+      <p>בלי ז'רגון ובלי הפחדות — מה באמת כדאי לדעת לפני שנכנסים למרפאת אסתטיקה.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card art-card rv">
+        <div class="art-cover"><svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#C4A15E" stroke-width="2" opacity=".65"><circle cx="200" cy="95" r="52"/><path d="M200 130C186 116 186 96 200 62c14 34 14 54 0 68Z" stroke-width="3"/><path d="M120 95h44M236 95h44" stroke-dasharray="2 6"/></g></svg></div>
+        <div class="art-body">
+          <span class="chip">מדריך</span>
+          <h3>ביוסטימולטורים: המדריך שכדאי לקרוא לפני שקובעים תור</h3>
+          <span class="meta">ד"ר בלה בן נפתלי · 6 דק' קריאה</span>
+        </div>
+      </div>
+      <div class="card art-card rv rv-d1">
+        <div class="art-cover"><svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#C4A15E" stroke-width="2" opacity=".65"><path d="M80 140c40-60 80-60 120-30s80 30 120-10" stroke-width="3"/><circle cx="130" cy="80" r="6"/><circle cx="230" cy="120" r="6"/><circle cx="310" cy="90" r="6"/></g></svg></div>
+        <div class="art-body">
+          <span class="chip">מיתוסים</span>
+          <h3>חמישה מיתוסים על רפואה אסתטית שהגיע הזמן להיפרד מהם</h3>
+          <span class="meta">ד"ר בלה בן נפתלי · 5 דק' קריאה</span>
+        </div>
+      </div>
+      <div class="card art-card rv rv-d2">
+        <div class="art-cover"><svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#C4A15E" stroke-width="2" opacity=".65"><path d="M90 150 260 60m0 0-14 34m14-34-34 14" stroke-width="3"/><circle cx="300" cy="120" r="26"/><path d="M290 120l7 7 13-14"/></g></svg></div>
+        <div class="art-body">
+          <span class="chip">הדרכה</span>
+          <h3>לפני ואחרי הזרקה: ההכנה, ההחלמה והטעויות הנפוצות</h3>
+          <span class="meta">ד"ר בלה בן נפתלי · 5 דק' קריאה</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ סגירה ============ -->
+<section id="contact" aria-label="תיאום ייעוץ">
+  <div class="container center">
+    <div class="rv" style="max-width:640px;margin-inline:auto">
+      <span class="eyebrow">הצעד הראשון</span>
+      <h2>הצעד הראשון הוא שיחה.<br>לא מזרק.</h2>
+      <p class="mt1">ייעוץ אישי עם ד"ר בן נפתלי — להכיר, להבין מה מתאים (ואם בכלל), ולצאת עם תשובה ברורה. ללא עלות וללא התחייבות.</p>
+      <div class="hero-ctas" style="justify-content:center">
+        <a class="btn btn-lg" data-tel href="tel:+972546613751" data-cta="final">להתקשר עכשיו</a>
+        <a class="btn btn-ghost" data-wa='היי, הגעתי מדף הבית ואשמח לתאם ייעוץ אישי עם ד&quot;ר בן נפתלי' target="_blank" rel="noopener" href="https://wa.me/972546613751">או לכתוב בוואטסאפ</a>
+      </div>
+      <p class="tiny mt2">מרפאת בוטיק · רקפות 26, אחוזת ברק · קבלה בתיאום מראש בלבד</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container foot-grid">
+    <div class="f-brand">
+      <svg class="brand-mark" viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="103" fill="none" stroke="#C4A15E" stroke-width="1.6" opacity=".5"/><g fill="none" stroke="#C4A15E" stroke-linecap="round" stroke-linejoin="round"><path d="M110 152 C 91 129, 91 95, 110 62 C 129 95, 129 129, 110 152 Z" stroke-width="4.4"/><path d="M110 152 C 91 129, 91 95, 110 62 C 129 95, 129 129, 110 152 Z" stroke-width="3.6" opacity=".82" transform="translate(110 152) rotate(-33) scale(.82) translate(-110 -152)"/><path d="M110 152 C 91 129, 91 95, 110 62 C 129 95, 129 129, 110 152 Z" stroke-width="3.6" opacity=".82" transform="translate(110 152) rotate(33) scale(.82) translate(-110 -152)"/><path d="M62 161 Q 110 184 158 161" stroke-width="3.2" opacity=".9"/></g></svg>
+      <strong>ד"ר בלה בן נפתלי</strong>
+      <p class="tag">רפואה אסתטית למראה טבעי · אחוזת ברק</p>
+      <p class="voice">"היופי הכי משכנע הוא זה שנראה כאילו נולדת איתו."</p>
+    </div>
+    <nav class="f-col" aria-label="ניווט תחתון">
+      <h4>ניווט</h4>
+      <a href="#hero">ראשי</a>
+      <a href="#about">אודות</a>
+      <a href="#treatments">טיפולים</a>
+      <a href="#articles">מאמרים</a>
+      <a href="#contact">צור קשר</a>
+    </nav>
+    <div class="f-col f-contact">
+      <h4>יצירת קשר</h4>
+      <p>רקפות 26, אחוזת ברק</p>
+      <p><a href="https://waze.com/ul?q=%D7%A8%D7%A7%D7%A4%D7%95%D7%AA%2026%20%D7%90%D7%97%D7%95%D7%96%D7%AA%20%D7%91%D7%A8%D7%A7&navigate=yes" target="_blank" rel="noopener">ניווט בווייז ←</a></p>
+      <p>קבלה בתיאום מראש בלבד</p>
+      <a data-tel href="tel:+972546613751"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l1.5 4.5L8 10a12 12 0 0 0 6 6l1.5-2.5L20 15v4a1.5 1.5 0 0 1-1.7 1.5A16.5 16.5 0 0 1 3.5 5.7 1.5 1.5 0 0 1 5 4Z"/></svg>054-661-3751</a><br>
+      <a data-wa='היי, אשמח לתאם ייעוץ אישי עם ד&quot;ר בן נפתלי (הגעתי מהאתר)' target="_blank" rel="noopener" href="https://wa.me/972546613751"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.9-1.4A10 10 0 1 0 12 2Zm4.6 14.1c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.2-.9-.3-1.5-.6-2.7-1.1-4.5-3.8-4.6-4-.2-.2-1.1-1.5-1.1-2.8s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4-.1.6.4.2.5.8 1.8.8 1.9.1.2.1.3-.2.5l-.4.5c-.1.2-.4.3-.1.7a6.7 6.7 0 0 0 3.4 3c.2.1.4.1.5-.1.1-.2.6-.7.8-1 .2-.2.4-.2.6-.1.2.1 1.4.7 1.7.8.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg>וואטסאפ למרפאה</a>
+    </div>
+  </div>
+  <div class="container legal-bar">
+    <span>© <span class="yy">2026</span> מרפאת ד"ר בלה בן נפתלי · כל הזכויות שמורות</span>
+    <span>התוכן באתר הוא מידע כללי ואינו מהווה ייעוץ רפואי אישי</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var CONFIG = { wa: '972546613751', phone: '+972546613751' };
+  var html = document.documentElement;
+  var body = document.body;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function still() { return reduced.matches; }
+  function waLink(text) { return 'https://wa.me/' + CONFIG.wa + '?text=' + encodeURIComponent(text); }
+  var PAGE_WA = body.getAttribute('data-wa-text') || 'היי, אשמח לתאם ייעוץ אישי';
+
+  body.classList.add('pagefade');
+  requestAnimationFrame(function () { requestAnimationFrame(function () { body.classList.add('pagein'); }); });
+
+  var header = document.querySelector('.site-header');
+  function onScrollHeader() { if (header) header.classList.toggle('scrolled', window.scrollY > 40); }
+  window.addEventListener('scroll', onScrollHeader, { passive: true });
+  onScrollHeader();
+
+  var burger = document.querySelector('.burger');
+  var mm = document.querySelector('.mobile-menu');
+  if (burger && mm) {
+    mm.querySelectorAll('.mm-item').forEach(function (el, i) { el.style.transitionDelay = (0.06 + i * 0.045) + 's'; });
+    function setMenu(open) {
+      body.classList.toggle('menu-open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? 'סגירת תפריט' : 'פתיחת תפריט');
+    }
+    burger.addEventListener('click', function () { setMenu(!body.classList.contains('menu-open')); });
+    mm.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  }
+
+  var ICONS = {
+    wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3.2-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.6 1.1 2.8c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3Z"/></svg>',
+    phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l1.5 4.5L8 10a12 12 0 0 0 6 6l1.5-2.5L20 15v4a1.5 1.5 0 0 1-1.7 1.5A16.5 16.5 0 0 1 3.5 5.7 1.5 1.5 0 0 1 5 4Z"/></svg>'
+  };
+  body.insertAdjacentHTML('beforeend',
+    '<a class="wa-float" data-cta="whatsapp-float" target="_blank" rel="noopener" aria-label="שיחת וואטסאפ עם המרפאה" href="' + waLink(PAGE_WA) + '">' + ICONS.wa + '</a>' +
+    '<div class="sticky-cta" aria-hidden="true"><a class="btn" data-cta="sticky-bar" href="#contact">לתיאום ייעוץ אישי ללא עלות</a>' +
+    '<a class="icon-btn" data-tel href="tel:' + CONFIG.phone + '" aria-label="חיוג למרפאה">' + ICONS.phone + '</a></div>');
+
+  document.querySelectorAll('[data-tel]').forEach(function (a) { a.href = 'tel:' + CONFIG.phone; });
+  document.querySelectorAll('a[data-wa]').forEach(function (a) { a.href = waLink(a.getAttribute('data-wa') || PAGE_WA); });
+
+  var hero = document.querySelector('.hero');
+  var bar = document.querySelector('.sticky-cta');
+  if (hero && bar && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) {
+      var out = !en[0].isIntersecting;
+      bar.classList.toggle('on', out);
+      bar.setAttribute('aria-hidden', out ? 'false' : 'true');
+      body.classList.toggle('bar-on', out);
+    }, { threshold: 0.05 }).observe(hero);
+  }
+
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' }) : null;
+  document.querySelectorAll('.rv').forEach(function (el) { io ? io.observe(el) : el.classList.add('in'); });
+
+  function animateCount(el) {
+    var to = parseFloat(el.getAttribute('data-to')) || 0;
+    if (still()) { el.firstChild.nodeValue = to.toLocaleString('he-IL'); return; }
+    var t0 = null, dur = 1400;
+    function step(ts) {
+      if (!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var v = Math.round(to * (1 - Math.pow(1 - p, 3)));
+      el.firstChild.nodeValue = v.toLocaleString('he-IL');
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if ('IntersectionObserver' in window) {
+    var cio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { animateCount(en.target); cio.unobserve(en.target); } });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('[data-to]').forEach(function (el) { cio.observe(el); });
+  } else {
+    document.querySelectorAll('[data-to]').forEach(function (el) { el.firstChild.nodeValue = el.getAttribute('data-to'); });
+  }
+
+  document.querySelectorAll('.yy').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('href').slice(1);
+      var target = id && document.getElementById(id);
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: still() ? 'auto' : 'smooth', block: 'start' }); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
